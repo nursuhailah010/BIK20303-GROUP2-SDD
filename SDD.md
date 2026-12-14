@@ -1,5 +1,4 @@
 PROCEDURE Login(username, password)
-
     INPUT: username (String), password (String)
     OUTPUT: LoginSuccess OR ErrorMessage
 
@@ -20,5 +19,4 @@ PROCEDURE Login(username, password)
     ELSE
         RETURN "Error: Username not found"
     END IF
-
 END PROCEDURE
