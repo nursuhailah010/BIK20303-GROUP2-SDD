@@ -1,3 +1,5 @@
+Module: User Login (PDL) 
+
 PROCEDURE Login(username, password)
 
     INPUT: username (String), password (String)
